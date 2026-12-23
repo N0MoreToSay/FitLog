@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="app_bg">#101512</color>
+    <color name="notification_text">#FFFFFFFF</color>
+    <color name="notification_subtext">#B3FFFFFF</color>
+    <color name="notification_action_text">#FFFFFFFF</color>
+    <color name="notification_action_primary_text">#FF10251D</color>
+    <color name="notification_action_fill">#FF6FD4AC</color>
+    <color name="notification_action_secondary">#FF355348</color>
+    <color name="notification_action_border">#FF50BD91</color>
+    <color name="notification_secondary_border">#80FFFFFF</color>
+    <color name="notification_action_primary_surface">#2650BD91</color>
+    <color name="notification_action_secondary_surface">#14FFFFFF</color>
+</resources>

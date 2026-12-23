@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ 的系统启动画面。
+         1.5.9：原来 windowSplashScreenAnimatedIcon 指向 App 图标、图标底色还是纯白，
+         于是"点图标 → 满屏白圈图标 → 原生启动页"会明显闪一下。
+         现在图标换成全透明图、图标底色改 App 底色，系统这一屏只剩一块底色，
+         和紧接着的 SplashView 无缝衔接。 -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/app_bg</item>
+        <item name="android:statusBarColor">@color/app_bg</item>
+        <item name="android:navigationBarColor">@color/app_bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowSplashScreenBackground">@color/app_bg</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_blank</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@color/app_bg</item>
+    </style>
+</resources>

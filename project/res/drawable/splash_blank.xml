@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 系统启动画面那张"图标"：给一张全透明图，让 Android 12+ 的 splash 只剩底色，
+     和紧接着的原生启动页（SplashView）连成一片，不再先闪一下 App 图标。 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#00000000" />
+</shape>
