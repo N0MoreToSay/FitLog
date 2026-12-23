@@ -39,14 +39,11 @@
 | 训练分析     | 按动作查看某一时间段的最大重量、估算 1RM（单次最大重量）和训练容量的变化情况曲线。|
 | 体重与形体照片  | 记录体重并沿曲线查看每天的数值，也可以从手机导入形体照片，留作日后对照。|
 | 自定义动作库   | 可以添加自己的动作，也能在「设置 → 动作库 → 导入动作库」用 CSV、TSV 或 JSON 换成自己的列表。切换或恢复内置动作库不会删除训练历史。见 [CSV 示例](examples/exercises.csv) 和[支持的字段与 JSON 示例](docs/FORMATS.md)。 |
-| 外观设置     | 支持切换主题和自定义强调色。                                                                                                                                    |
+| 个性化设置 | 支持切换主题、字体和自定义强调色，支持休息时长、默认训练组数、提示音等多种训练相关设置。                                                                   |
+|离线使用与备份| 不用注册，也不用联网。训练记录、体重和照片都保存在手机上，不会自动同步。换手机或卸载前，在「设置 → 导出备份」生成 ZIP，把文件另存到应用之外；在新手机上用「设置 → 导入备份」恢复。|
 
-## 离线使用与备份
 
-不用注册，也不用联网。训练记录、体重和照片都保存在手机上，不会自动同步。换手机或卸载前，在「设置 → 导出备份」生成 ZIP，把文件另存到应用之外；在新手机上用「设置 → 导入备份」恢复。
-
-<details>
-<summary>从源码构建与测试</summary>
+## 从源码构建与测试
 
 需要 Python 3、JDK 17、Android SDK Platform 34 和 Build Tools 34.0.0，不需要 Gradle。将 `ANDROID_HOME` 指向 SDK，并设置 `JAVA_HOME` 或将 JDK 的 `bin` 加到 `PATH`。
 
@@ -57,7 +54,7 @@ python3 -m unittest discover -s tests -v
 
 构建产物是 `build/FitLog-unsigned.apk`，安装前需要签名。要运行 JVM 回归用例，将 `FITLOG_ANDROID_JSON_JAR` 指向 `com.vaadin.external.google:android-json:0.0.20131108.vaadin1` 的本地 JAR；未设置时，这些用例会跳过。
 
-</details>
+
 
 ## 许可证
 
